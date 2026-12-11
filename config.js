@@ -1,6 +1,4 @@
-// Paste the two values from Supabase: Project Settings > API.
-// The anon key is meant to be public. Your data is protected by your login.
 window.ASSISTANT_CONFIG = {
-  SUPABASE_URL: "YOUR-PROJECT-URL",
-  SUPABASE_ANON_KEY: "YOUR-ANON-KEY",
+  SUPABASE_URL: https://hdpxoxpnrwaaazobprsr.supabase.co/rest/v1/
+  SUPABASE_ANON_KEY: sb_publishable_NeYCtIrEE2hTRP_tqxJuhQ_gJ2GQYgM
 };
